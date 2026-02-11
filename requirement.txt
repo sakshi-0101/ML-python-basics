@@ -1,0 +1,6 @@
+seaborn
+flask
+streamlit
+memory-profiler
+scikit-learn
+bs4
